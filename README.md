@@ -27,5 +27,5 @@
   </tr>
 </table>
 
-<script src="https://www.stats4u.net/s4u.js" data-id="9131332114" data-style="902" async></script>
+<a href="https://www.stats4u.net/live/9131332114"><img src="https://www.stats4u.net/c/9131332114-902.png" alt="Licznik odwiedzin"></a>
 <!-- Stats4U #9131332114 · Statystyki i ustawienia tego licznika: https://www.stats4u.net/live/9131332114 -->
